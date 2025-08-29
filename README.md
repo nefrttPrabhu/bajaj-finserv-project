@@ -25,16 +25,26 @@ A REST API built with Node.js + Express as part of the Full Stack Mini Project.
 ### Response
 ```json
 {
-  "is_success": true,
-  "user_id": "abhinav_gupta_01012003",
-  "email": "abhiguptahmr@gmail.com",
-  "roll_number": "ABC123",
-  "odd_numbers": ["1"],
-  "even_numbers": ["334", "4"],
-  "alphabets": ["A", "R"],
-  "special_characters": ["$"],
-  "sum": "339",
-  "concat_string": "Ra"
+    "is_success": true,
+    "user_id": "prabhu_naman_27102002",
+    "email": "prabhunaman00027@gmail.com",
+    "roll_number": "22BCE10784",
+    "odd_numbers": [
+        "1"
+    ],
+    "even_numbers": [
+        "334",
+        "4"
+    ],
+    "alphabets": [
+        "A",
+        "R"
+    ],
+    "special_characters": [
+        "$"
+    ],
+    "sum": "339",
+    "concat_string": "Ra"
 }
 ```
 
